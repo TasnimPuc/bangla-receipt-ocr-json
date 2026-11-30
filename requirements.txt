@@ -1,0 +1,19 @@
+torch
+transformers
+peft
+accelerate
+bitsandbytes         # 4-bit 7B baseline (GPU)
+pillow               # needs libraqm for Bangla shaping (present on Kaggle; apt install libraqm0 elsewhere)
+pytesseract          # + the tesseract binary (apt install tesseract-ocr); ben/eng tessdata_best are downloaded
+opencv-python-headless
+rapidfuzz
+numpy
+pandas
+matplotlib
+tabulate
+requests
+openai               # optional: OpenAI-compatible endpoint
+huggingface_hub>=1.3,<2.0
+streamlit
+google-cloud-storage   # optional cache / checkpoint backup
+ipython

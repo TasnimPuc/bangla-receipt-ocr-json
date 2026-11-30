@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers
+peft
+accelerate
+pillow
+pytesseract
+opencv-python-headless
+requests
+huggingface_hub
+streamlit

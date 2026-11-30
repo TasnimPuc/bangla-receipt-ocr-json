@@ -1,0 +1,8 @@
+lang,bangla_digits,layout,count,mean
+bn,False,table,68,0.1697300281179292
+bn,False,thermal,32,0.1285595461755855
+bn,True,table,114,0.1703245766548487
+bn,True,thermal,66,0.1528152277307193
+en,False,table,81,0.1166640648020584
+en,False,thermal,39,0.09275215473555827
+all,,,400,0.14556369360542912
