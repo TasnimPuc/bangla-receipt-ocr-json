@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/bangla-receipt-ocr-json",
     "url": "https://github.com/TasnimPuc/bangla-receipt-ocr-json",
-    "generated": "2026-11-30T06:45Z",
+    "generated": "2026-12-07T04:42Z",
     "window_days": 90,
     "description": "Bangladeshi cash memo / receipt photo \u2192 JSON (date, items, total): Tesseract ben+eng OCR + rules / zero-shot / LoRA-tuned Qwen2.5, synthetic memos + CORD test.",
     "topics": [
@@ -26,10 +26,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-30T06:42:56Z",
-    "pushed": "2026-11-30T06:43:04Z",
-    "days_since_push": 0.0,
-    "commits_window": 1,
-    "commits_year": 1,
+    "pushed": "2026-11-30T06:46:01Z",
+    "days_since_push": 6.91,
+    "commits_window": 2,
+    "commits_year": 2,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -60,7 +60,7 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 1,
+    "ci_runs": 2,
     "ci_success_rate": 1.0,
     "releases": 0,
     "last_release": null,
@@ -69,11 +69,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 49,
+    "score": 50,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 15.0,
+        "score": 16.5,
         "max": 25
       },
       "community": {
